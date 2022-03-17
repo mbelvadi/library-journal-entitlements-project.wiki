@@ -14,7 +14,27 @@ GitHub Actions run scripts to test and build the application on GitHub servers. 
 
 ## Where are they?
 
-The workflow scripts are in [`.github/workflows`](https://github.com/UPEI-Android/library-journal-entitlements-project/tree/main/.github/workflows). You can view all GitHub Action workflow jobs (currently running and completed) on [the repo Actions page](https://github.com/UPEI-Android/library-journal-entitlements-project/actions).
+The workflow scripts are in [`.github/workflows`](https://github.com/UPEI-Android/library-journal-entitlements-project/tree/main/.github/workflows). You can view all GitHub Actions workflow jobs (currently running and completed) on [the repo Actions page](https://github.com/UPEI-Android/library-journal-entitlements-project/actions).
+
+## Downloading the latest build of the application
+
+### NOTE: Regular users should not follow these steps, only project contributors
+#### Regular users can find the latest released build on [the Releases page](https://github.com/UPEI-Android/library-journal-entitlements-project/releases)
+
+**Visit [the repo Actions page](https://github.com/UPEI-Android/library-journal-entitlements-project/actions),**
+
+**Click on PHP Build,** 
+
+![image](https://user-images.githubusercontent.com/29820235/158861030-86cbe24b-c26b-4385-819e-a221725e1ee3.png)
+
+**Click on the latest workflow run for PHP Build,**
+
+![image](https://user-images.githubusercontent.com/29820235/158861228-2b1c2225-1a4d-4589-983a-4dcb85048e9d.png)
+
+**And click on the build artifact to download**
+
+![image](https://user-images.githubusercontent.com/29820235/158861606-0cb63686-3e97-44bf-ac61-45b1e1049162.png)
+
 
 ## Maintenance
 
