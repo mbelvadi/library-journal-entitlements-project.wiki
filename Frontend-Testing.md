@@ -23,6 +23,8 @@ act(() => {
 
 You provide `act()` with a function which performs the state change you wish to happen.
 
+If you are trying to change the state of a component which depends on the completion of changing the state of another component (like in the example above), you must write another `act()` so that the state change will be visible to the application.
+
 
 ## Documentation for Test Libraries
 
