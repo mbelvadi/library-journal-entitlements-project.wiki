@@ -8,7 +8,7 @@ Inside a test, if you are changing the state of a React component, you **MUST** 
 
 A use of `act()` may look like this:
 ```javascript
-const component = screen.getByLabelText(/role/i);
+const component = screen.getByLabelText(/component-label/i);
 const submitButton = screen.getByText(/submit/i);
 const newValue = 10;
 
