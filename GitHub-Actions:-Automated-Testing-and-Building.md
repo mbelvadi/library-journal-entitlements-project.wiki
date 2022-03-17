@@ -2,7 +2,7 @@ As it stands now, GitHub Actions have been added to this repo for testing and bu
 
 ## What do they do?
 
-GitHub Actions run scripts to test and build the application on GitHub servers. They are in place as a final check before things are committed to `main`, and as a way of automating the building of the application into a `.zip` file.
+GitHub Actions run scripts to test and build the application on GitHub servers. They are in place as a final check before things are committed to `main`, and as a way of automating the building of the application into a `.zip` file when changes are pushed to `release`.
 
 ## When do they run?
 
