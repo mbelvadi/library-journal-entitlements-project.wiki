@@ -24,7 +24,7 @@ act(() => {
 You provide `act()` with a function which performs the state change you wish to happen.
 
 
-### Testing Library Documentation
+## Documentation for Test Libraries
 
-This project uses Jest as the test suite runner and React Testing Library for component and DOM testing.
+This project uses Jest as the test suite runner and React Testing Library for React component and DOM testing.
 You can find [the documentation for Jest here](https://jestjs.io/docs/using-matchers), [the documentation for Testing Library here](https://testing-library.com/docs/queries/about), and [the documentation for Jest-DOM here](https://github.com/testing-library/jest-dom#table-of-contents).
