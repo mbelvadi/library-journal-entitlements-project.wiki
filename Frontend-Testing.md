@@ -1,0 +1,30 @@
+The first frontend tests have been committed to the repo; they can be found in [client/src/tests](https://github.com/UPEI-Android/library-journal-entitlements-project/tree/main/client/src/tests).
+
+If wanting to create new tests, you can observe the style of testing in the files there.
+
+## Know when to use `act()`
+
+Inside a test, if you are changing the state of a React component, you **MUST** make the change to the state inside an `act()` function.
+
+A use of `act()` may look like this:
+```javascript
+const component = screen.getByLabelText(/role/i);
+const submitButton = screen.getByText(/submit/i);
+const newValue = 10;
+
+act(() => {
+  fireEvent.change(component, { target: { value: newValue } });
+});
+
+act(() => {
+  fireEvent.click(submitButton);
+});
+```
+
+You provide `act()` with a function which performs the state change you wish to happen.
+
+
+### Testing Library Documentation
+
+This project uses Jest as the test suite runner and React Testing Library for component and DOM testing.
+You can find [the documentation for Jest here](https://jestjs.io/docs/using-matchers), [the documentation for Testing Library here](https://testing-library.com/docs/queries/about), and [the documentation for Jest-DOM here](https://github.com/testing-library/jest-dom#table-of-contents).
