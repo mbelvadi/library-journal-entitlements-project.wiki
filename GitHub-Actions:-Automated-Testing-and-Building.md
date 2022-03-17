@@ -19,6 +19,7 @@ The workflow scripts are in [`.github/workflows`](https://github.com/UPEI-Androi
 ## Maintenance
 
 These GitHub Actions don't require much maintenance.
+
 They would have to be edited if we want to:
 * Change the Node.js version
 * Change the naming scheme of the build artifacts
