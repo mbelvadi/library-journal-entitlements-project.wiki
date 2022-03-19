@@ -43,5 +43,6 @@ These GitHub Actions don't require much maintenance.
 They would have to be edited if we want to:
 * Change the Node.js version
 * Change the naming scheme of the build artifacts
+* Update the version of the GitHub Action dependencies in use
 * Change the toolchain in use
 * Change the testing framework in use
