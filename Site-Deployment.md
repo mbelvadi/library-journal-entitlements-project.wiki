@@ -18,9 +18,9 @@ The site was built using a PHP backend with Apache hosting in mind, that being s
 
 # Step-by-step Installation
 
-The following installation steps were done on a new **Ubuntu 20.04 EC2 instance**. For this setup, we will overwrite the default `var/www/html` folder created by Apache. If you want to set up the app as a new site take a look at this [article](https://www.liquidweb.com/kb/configure-apache-virtual-hosts-ubuntu-18-04/) which explains the steps to do so.
+**NOTE:** The following installation steps were done on a new **Ubuntu 20.04 EC2 instance**. For this setup, we will overwrite the default `var/www/html` folder created by Apache. If you want to set up the app as a new site take a look at this [article](https://www.liquidweb.com/kb/configure-apache-virtual-hosts-ubuntu-18-04/) which explains the steps to do so.
 
-## Steps:
+**Environment:** Ubuntu 20.04 EC2 instance
 
 1. Install apache
    - `apt install apache2`
