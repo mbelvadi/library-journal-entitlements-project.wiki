@@ -1,5 +1,7 @@
 # Frontend
 
+Make sure you are in the `client` directory and not the repo root.
+
 [From npm docs](https://docs.npmjs.com/specifying-dependencies-and-devdependencies-in-a-package-json-file): `npm install <package-name>`
 
 For dependencies only required for development/testing, use `npm install --save-dev <package-name>`.
