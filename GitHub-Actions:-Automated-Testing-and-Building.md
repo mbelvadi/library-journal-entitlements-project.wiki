@@ -1,16 +1,14 @@
-As it stands now, GitHub Actions have been added to this repo for testing and building the frontend and backend of the app.
+As it stands now, GitHub Actions have been added to this repo for testing and building the app.
 
 ## What do they do?
 
-GitHub Actions run scripts to test and build the application on GitHub servers. They are in place as a final check before things are committed to `main`, and as a way of automating the building of the application into a `.zip` file when changes are pushed to `release`.
+GitHub Actions run 'workflow' scripts to test and build the application on GitHub servers. They are in place as a final check before things are committed to `main` and `release`, and as a way of automating the building of the application into a `.zip` file when changes are pushed to `release`.
 
 ## When do they run?
 
-[Node Test](https://github.com/UPEI-Android/library-journal-entitlements-project/blob/main/.github/workflows/node.js-test.yml) and [PHP Test](https://github.com/UPEI-Android/library-journal-entitlements-project/blob/main/.github/workflows/php-test.yml) will run when there is a PR or push to `main` and will run tests for the two environments.
+[Test](https://github.com/UPEI-Android/library-journal-entitlements-project/blob/main/.github/workflows/test.yml) will run when there is a PR or push to `main` or `release` and will run tests for both the frontend and backend.
 
-[Node Build](https://github.com/UPEI-Android/library-journal-entitlements-project/blob/main/.github/workflows/node.js-build.yml) will run when there is a PR or push to `release`; it runs tests for the frontend and it produces a build artifact of the frontend with `npm run build`.
-
-[PHP Build](https://github.com/UPEI-Android/library-journal-entitlements-project/blob/main/.github/workflows/php-build.yml) triggers upon successful completion of [Node Build](https://github.com/UPEI-Android/library-journal-entitlements-project/blob/main/.github/workflows/node.js-build.yml); it runs tests for the backend and it produces a build artifact that contains the backend and the frontend in a single folder titled "LJEP".
+[Build](https://github.com/UPEI-Android/library-journal-entitlements-project/blob/main/.github/workflows/build.yml) will run when there is a PR or push to `release`. It does not run tests itself, only builds the frontend and backend into a single `.zip`.
 
 ## Where are they?
 
@@ -21,19 +19,16 @@ The workflow scripts are in [`.github/workflows`](https://github.com/UPEI-Androi
 ### NOTE: Regular users should not follow these steps, only project contributors
 #### Regular users can find the latest released build on [the Releases page](https://github.com/UPEI-Android/library-journal-entitlements-project/releases)
 
-**Visit [the repo Actions page](https://github.com/UPEI-Android/library-journal-entitlements-project/actions),**
+**Visit [the Build workflow tab on the repo Actions page](https://github.com/UPEI-Android/library-journal-entitlements-project/actions/workflows/build.yml),**
 
-**Click on PHP Build,** 
+**Click on the latest workflow run,**
 
-![image](https://user-images.githubusercontent.com/29820235/158861030-86cbe24b-c26b-4385-819e-a221725e1ee3.png)
+![ga-1](https://user-images.githubusercontent.com/29820235/161167218-21fd3c35-da0b-4283-8c6e-2717205d0557.png)
 
-**Click on the latest workflow run for PHP Build,**
-
-![image](https://user-images.githubusercontent.com/29820235/158861228-2b1c2225-1a4d-4589-983a-4dcb85048e9d.png)
 
 **And click on the build artifact to download**
 
-![image](https://user-images.githubusercontent.com/29820235/158861606-0cb63686-3e97-44bf-ac61-45b1e1049162.png)
+![ga-2](https://user-images.githubusercontent.com/29820235/161167230-ffdd024f-7f94-4840-b96e-c3cc84ab42d2.png)
 
 
 ## Maintenance
@@ -48,10 +43,10 @@ They would have to be edited if we want to:
 * Change the testing framework in use
 
 The GitHub Action dependencies currently in use are:
-* [actions/checkout@v2](https://github.com/actions/checkout) (Node Test, Node Build, PHP Test, PHP Build)
-* [actions/setup-node@v2](https://github.com/actions/setup-node); node version 16.x (Node Test, Node Build)
-* [actions/upload-artifact@v3](https://github.com/actions/upload-artifact) (Node Build, PHP Build)
-* [actions/cache@v2](https://github.com/actions/cache) (PHP Test, PHP Build)
-* [dawidd6/action-download-artifact@v2.17.0](https://github.com/dawidd6/action-download-artifact) (PHP Build)*
+* [actions/checkout@v2](https://github.com/actions/checkout) (Test, Build)
+* [actions/setup-node@v2](https://github.com/actions/setup-node); node version 16.x (Test, Build)
+* [actions/cache@v2](https://github.com/actions/cache) (Test, Build)
+* [actions/upload-artifact@v3](https://github.com/actions/upload-artifact) (Build)
+* [actions/download-artifact@v3](https://github.com/actions/download-artifact) (Build)
 
 *The only Action that is "unofficial" (made by an independent dev and not GitHub)
