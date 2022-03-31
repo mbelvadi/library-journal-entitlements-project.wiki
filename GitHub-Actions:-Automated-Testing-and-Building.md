@@ -46,3 +46,10 @@ They would have to be edited if we want to:
 * Update the version of the GitHub Action dependencies in use
 * Change the toolchain in use
 * Change the testing framework in use
+
+The GitHub Action dependencies currently in use are:
+* actions/checkout@v2 (Node Test, Node Build, PHP Test, PHP Build)
+* actions/setup-node@v2; node version 16.x (Node Test, Node Build)
+* actions/upload-artifact@v3 (Node Build, PHP Build)
+* actions/cache@v2 (PHP Test, PHP Build)
+* dawidd6/action-download-artifact@v2.17.0 (PHP Build)
