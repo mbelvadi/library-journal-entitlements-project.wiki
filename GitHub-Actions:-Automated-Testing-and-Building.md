@@ -48,8 +48,10 @@ They would have to be edited if we want to:
 * Change the testing framework in use
 
 The GitHub Action dependencies currently in use are:
-* actions/checkout@v2 (Node Test, Node Build, PHP Test, PHP Build)
-* actions/setup-node@v2; node version 16.x (Node Test, Node Build)
-* actions/upload-artifact@v3 (Node Build, PHP Build)
-* actions/cache@v2 (PHP Test, PHP Build)
-* dawidd6/action-download-artifact@v2.17.0 (PHP Build)
+* [actions/checkout@v2](https://github.com/actions/checkout) (Node Test, Node Build, PHP Test, PHP Build)
+* [actions/setup-node@v2](https://github.com/actions/setup-node); node version 16.x (Node Test, Node Build)
+* [actions/upload-artifact@v3](https://github.com/actions/upload-artifact) (Node Build, PHP Build)
+* [actions/cache@v2](https://github.com/actions/cache) (PHP Test, PHP Build)
+* [dawidd6/action-download-artifact@v2.17.0](https://github.com/dawidd6/action-download-artifact) (PHP Build)*
+
+*The only Action that is "unofficial" (made by an independent dev and not GitHub)
