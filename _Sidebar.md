@@ -1,15 +1,15 @@
 # [Home](Home)
 
 
-# End Users
+## End Users
 (no docs yet)
 
-# Server Admins
+## Server Admins
 
 * ### [Site Deployment (WIP)](Site-Deployment-(WIP))
 
 
-# Contributers and Maintainers
+## Contributers and Maintainers
 
 * ### [Developer Setup & Tips](Developer-Setup-&-Tips)
 
@@ -17,6 +17,6 @@
 
 * ### [Frontend Testing](Frontend-Testing)
 
-* ### [GitHub Actions: Automated Testing and Building](GitHub-Actions:-Automated-Testing-and-Building)
+* ### [GitHub Actions: Automated Testing and Building](./GitHub-Actions:-Automated-Testing-and-Building)
 
 * ### [Adding Dependencies](Adding-Dependencies)
