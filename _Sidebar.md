@@ -1,10 +1,8 @@
-# Home
-
-## [Home](Home)
-
+# [Home](Home)
 
 ***
 
-# Developer
+# Contributers and Maintainers
 
-## [Adding Dependencies](Adding-Dependencies)
+* [Adding Dependencies](Adding-Dependencies)
+* [Developer Setup & Tips](Developer-Setup-&-Tips)
