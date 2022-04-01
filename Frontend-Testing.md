@@ -2,6 +2,10 @@ The first frontend tests have been committed to the repo; they can be found in [
 
 If wanting to create new tests, you can observe the style of testing in the files there.
 
+# Notice - Use `userEvent` not `fireEvent` for testing user inputs
+
+Going forward, we should not use [`fireEvent`](https://testing-library.com/docs/dom-testing-library/api-events/). We should use [`userEvent`](https://testing-library.com/docs/user-event/intro/) for all future testing and if we get the chance, quickly rewrite old ones.
+
 ## Know when to use `act()`
 
 Inside a test, if you are changing the state of a React component, you **MUST** make the change to the state inside an `act()` function.
