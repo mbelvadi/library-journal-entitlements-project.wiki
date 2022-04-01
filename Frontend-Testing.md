@@ -1,4 +1,4 @@
-The first frontend tests have been committed to the repo; they can be found in [`client/src/tests`](https://github.com/UPEI-Android/library-journal-entitlements-project/tree/main/client/src/tests).
+The front end tests can be found in [`client/src/tests`](https://github.com/UPEI-Android/library-journal-entitlements-project/tree/main/client/src/tests).
 
 If wanting to create new tests, you can observe the style of testing in the files there.
 
