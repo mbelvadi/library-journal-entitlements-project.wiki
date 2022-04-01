@@ -5,6 +5,25 @@ For general Javascript referencing, **there is no better resource than [MDN](htt
 You can use the site to navigate the documentation, or append 'MDN' to your Google searches.
 
 You will have to know roughly what the name of the thing your looking for is.
+See more in [the React Docs on JSX](https://reactjs.org/docs/introducing-jsx.html)
+
+## Arrow Functions
+```jsx
+() => {};
+
+// or
+
+const func = (var) => {
+    // function body
+};
+```
+This is Javascript shorthand for a function, known as "arrow functions".
+
+In the first instance, we are creating an anonymous function that accepts nothing and executes nothing.
+
+In the second, we are using the shorthand to define an object that is the arrow function.
+
+More info [on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions). 
 
 ## JSX - "Why is there HTML in my Javascript?"
 ```jsx
@@ -26,25 +45,6 @@ In this example, we have a Javascript function that returns a React component in
 
 You can see in the properties 'key' and 'onClick', we are using `{}` curly braces to evaluate Javascript inside the HTML expression. `onClick={() => downloadFile(link)}` assigns an arrow function to the property 'onClick'. 
 
-See more in [the React Docs on JSX](https://reactjs.org/docs/introducing-jsx.html)
-
-## Arrow Functions
-```jsx
-() => {};
-
-// or
-
-const func = (var) => {
-    // function body
-};
-```
-This is Javascript shorthand for a function, known as "arrow functions".
-
-In the first instance, we are creating an anonymous function that accepts nothing and executes nothing.
-
-In the second, we are using the shorthand to define an object that is the arrow function.
-
-More info [on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions). 
 
 ## React `useEffect()`
 ```jsx
@@ -62,3 +62,34 @@ If no dependencies array is provided, the provided function will run every time 
 If the array is empty, `[]`, the function will run once when the component is constructed.
 
 See more in [the React docs on "Using the Effect Hook"](https://reactjs.org/docs/hooks-effect.html)
+
+## Ternary Operator
+```jsx
+const envAppRoute =
+process.env.NODE_ENV === 'development'
+  ? `http://localhost/library-journal-entitlements-project/server/routes`
+  : `${data.appRoute}/routes`;
+```
+The ternary operator is a shortform if statement.
+
+If the statement, `process.env.NODE_ENV === 'development'` is true, then the whole expression evaluates to what follows the `?`; if the statement is false, the whole expression evaluates to what follows the `:`.
+
+## WIP - Snippets to describe/explain
+```jsx
+// const vs let
+
+// useState()
+const [fileLinks, setFileLinks] = React.useState([]);
+
+// destructuring
+const { style, apiRoute } = React.useContext(AppContext);
+{...obj, prop}
+
+// async and await
+const getFileLinks = async () => {
+    const data = await (await fetch(`${apiRoute}/list-files`)).json();
+    setFileLinks(data);
+  };
+
+
+```
