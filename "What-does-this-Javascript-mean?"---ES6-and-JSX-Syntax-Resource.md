@@ -74,10 +74,30 @@ The ternary operator is a shortform if statement.
 
 If the statement, `process.env.NODE_ENV === 'development'` is true, then the whole expression evaluates to what follows the `?`; if the statement is false, the whole expression evaluates to what follows the `:`.
 
+## `const` vs `let` vs `var`
+
+`const` declares a variable that cannot be reassigned in the local scope.
+
+**Important Note**: declaring a variable with `const` **DOES NOT MAKE IT IMMUTABLE**. It only prevents reassignment.
+
+```jsx
+const myList = [ 0, 1, 2 ];
+myList.push(3); // valid. the list will be mutated
+myList = [ 4, 5, 6]; // invalid. reassignment of const variables is not allowed
+```
+
+`let` is equivalent to `const` except it allows reassignment.
+
+`var` declarations make the variable of global scope. Global state is frowned upon, inconsistent, and should never *need* to be used.
+
+We recommend you use `const` until you find out you need to reassign the variable. If you do have to reassign, please use `let` and never `var`.
+
 ## WIP - Snippets to describe/explain
 ```jsx
-// const vs let vs var
 // prefer left to right
+const myList = [ 0, 1, 2 ];
+myList.push(3); // valid. the list will be mutated
+myList = [ 4, 5, 6]; // invalid. reassignment of const variables is not allowed
 
 // useState()
 const [fileLinks, setFileLinks] = React.useState([]);
@@ -94,7 +114,6 @@ const getFileLinks = async () => {
 
 ```
 
-**Important Note**: declaring a variable with `const` **DOES NOT MAKE IT IMMUTABLE**. It only prevents reassignment. Ie.
 
 [Destructuring MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment#object_destructuring)
 
