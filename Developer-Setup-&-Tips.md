@@ -66,17 +66,17 @@ The following steps outline how to set up the PHP server on windows using XAMPP 
 
    Once you have XAMPP downloaded you are going to want to open it up and start the APACHE server.
 
-   ![Start Apache XAMPP](https://github.com/UPEI-Android/library-journal-entitlements-project/blob/main/server/assets/xampp-start-apache.png?raw=true)
+![image](https://user-images.githubusercontent.com/29820235/161195887-f4a777f8-c731-4172-bc69-d029818629d7.png)
 
 3. Clone Repo into htdocs folder
 
    the htdocs folder will can be found in `~/xampp/htdocs`. You can get to this by clicking on the explorer button within XAMPP.
 
-   ![XAMPP explorer button](https://github.com/UPEI-Android/library-journal-entitlements-project/blob/main/server/assets/xampp-explorer.png?raw=true)
+![image](https://user-images.githubusercontent.com/29820235/161195872-93797e0e-d8a1-4749-bc5a-590f02ba45d2.png)
 
 4. Once you clone the repository you should be able to to navigate to `localhost/{project-folder-name}` (replace project-folder-name) with whatever you call the folder the proejct lives in) and you will see a screen like this:
 
-   ![Localhost server directory](https://github.com/UPEI-Android/library-journal-entitlements-project/blob/main/server/assets/apache-server.png?raw=true)
+![image](https://user-images.githubusercontent.com/29820235/161195844-fa76115f-b32a-4dd1-afd1-495336236c49.png)
 
 Congrats! You have now set up the PHP server in your dev environment. Read on as there are a few more things to do in order to get everything working.
 
@@ -88,7 +88,7 @@ The actual dependencies are not committed to the repo so to download them you wi
 
 Some dependencies may depend on certain PHP extensions such as the gd PHP extension. In XAMPP you can enable these extensions by navigating to your php.ini file.
 
-![XAMPP PHP ini](https://github.com/UPEI-Android/library-journal-entitlements-project/blob/main/server/assets/xampp-php-ini.png?raw=true)
+![image](https://user-images.githubusercontent.com/29820235/161195917-27c76ebf-1e81-4d48-97a8-404c80904933.png)
 
 Once in the `php.ini` file you are going to want to find the line containing the
 gd extension `;extension=gd` and remove the colon. You can then save the file
