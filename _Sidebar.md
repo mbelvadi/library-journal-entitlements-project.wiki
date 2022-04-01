@@ -15,6 +15,8 @@
 
 * ### [Application Technical Overview](Application-Technical-Overview)
 
+* ### ["What does this Javascript mean?" ES6 and JSX Syntax Resource]("What-does-this-Javascript-mean%3F"---ES6-and-JSX-Syntax-Resource)
+
 * ### [Frontend Testing](Frontend-Testing)
 
 * ### [GitHub Actions: Automated Testing and Building](./GitHub-Actions:-Automated-Testing-and-Building)
