@@ -147,8 +147,8 @@ const myApiRoute = result.apiRoute;
 
 //3
 let variable = null;
-// ... other stuff ...
-({variable} = obj);
+
+({variable} = object);
 ```
 
 Destructuring is a shorthand for assigning the contents of an object to one or more local variables.
@@ -187,4 +187,7 @@ const getFileLinks = async () => {
     setFileLinks(data);
 };
 
+// spread
+
 ```
+[MDN Spread](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax)
