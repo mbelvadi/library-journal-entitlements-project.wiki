@@ -2,11 +2,15 @@
 
 
 ## End Users
-(no docs yet)
+
+* ### [App Basic Usage](App-Basic-Usage)
+
 
 ## Server Admins
 
 * ### [Site Deployment (WIP)](Site-Deployment-(WIP))
+
+* ### [Site Update Process](Site-Update-Process)
 
 
 ## Contributers and Maintainers
