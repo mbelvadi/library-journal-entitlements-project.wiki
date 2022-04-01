@@ -1,11 +1,10 @@
 ## The Best Reference
 
-For general Javascript referencing, **there is no better resource than [MDN](https://developer.mozilla.org/en-US/)**
+For general Javascript referencing, **there is no better resource than [MDN](https://developer.mozilla.org/en-US/).**
 
 You can use the site to navigate the documentation, or append 'MDN' to your Google searches.
 
 You will have to know roughly what the name of the thing your looking for is.
-See more in [the React Docs on JSX](https://reactjs.org/docs/introducing-jsx.html)
 
 ## Arrow Functions
 ```jsx
@@ -45,6 +44,7 @@ In this example, we have a Javascript function that returns a React component in
 
 You can see in the properties 'key' and 'onClick', we are using `{}` curly braces to evaluate Javascript inside the HTML expression. `onClick={() => downloadFile(link)}` assigns an arrow function to the property 'onClick'. 
 
+See more in [the React Docs on JSX](https://reactjs.org/docs/introducing-jsx.html).
 
 ## React `useEffect()`
 ```jsx
@@ -61,7 +61,7 @@ The function provided to `useEffect()` will run when the value of any of the var
 If no dependencies array is provided, the provided function will run every time the component is rendered.
 If the array is empty, `[]`, the function will run once when the component is constructed.
 
-See more in [the React docs on "Using the Effect Hook"](https://reactjs.org/docs/hooks-effect.html)
+See more in [the React docs on "Using the Effect Hook"](https://reactjs.org/docs/hooks-effect.html).
 
 ## Ternary Operator
 ```jsx
@@ -76,7 +76,8 @@ If the statement, `process.env.NODE_ENV === 'development'` is true, then the who
 
 ## WIP - Snippets to describe/explain
 ```jsx
-// const vs let
+// const vs let vs var
+// prefer left to right
 
 // useState()
 const [fileLinks, setFileLinks] = React.useState([]);
@@ -91,5 +92,10 @@ const getFileLinks = async () => {
     setFileLinks(data);
   };
 
-
 ```
+
+**Important Note**: declaring a variable with `const` **DOES NOT MAKE IT IMMUTABLE**. It only prevents reassignment. Ie.
+
+[Destructuring MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment#object_destructuring)
+
+[React `useState()`](https://reactjs.org/docs/hooks-state.html)
