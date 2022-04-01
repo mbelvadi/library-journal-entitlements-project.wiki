@@ -1,12 +1,12 @@
 This is a simple resource to help you identify language features that are used in this project's codebase.
 
-## The Best Reference
+## MDN - The Best Reference
 
 For general Javascript referencing, **there is no better resource than [MDN](https://developer.mozilla.org/en-US/).**
 
 You can use the site to navigate the documentation, or append 'MDN' to your Google searches.
 
-You will have to know roughly what the name of the thing your looking for is.
+You will have to know roughly the name of the thing you're looking for. But, once you know the name, MDN will have all the answers you could ever want.
 
 ## Arrow Functions () => {}
 ```jsx
