@@ -1,9 +1,5 @@
 # Frontend
 
-## Getting Started with Create React App
-
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
-
 ### Available Scripts
 
 In the project directory, you can run:
@@ -79,6 +75,28 @@ The following steps outline how to set up the PHP server on windows using XAMPP 
 ![image](https://user-images.githubusercontent.com/29820235/161195844-fa76115f-b32a-4dd1-afd1-495336236c49.png)
 
 Congrats! You have now set up the PHP server in your dev environment. Read on as there are a few more things to do in order to get everything working.
+
+## Alternative Install (Ubuntu/Debian)
+
+1. Install all packages required
+
+`sudo apt update && sudo apt install apache2 php7.4 php7.4-sqlite3 php7.4-zip php7.4-curl php7.4-xml php7.4-mbstring`
+
+2. Enable apache2 service (will start on boot)
+
+`sudo systemctl enable apache2.service`
+
+3. Enable apache2 modules
+
+`sudo a2enmod headers rewrite`
+
+4. Edit default configuration. Replace `nano` with your preferred editor
+
+`sudo nano /etc/apache2/apache2.conf`
+
+Find 
+
+```
 
 ## Composer
 
