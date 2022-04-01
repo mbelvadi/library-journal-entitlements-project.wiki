@@ -48,5 +48,3 @@ The GitHub Action dependencies currently in use are:
 * [actions/cache@v2](https://github.com/actions/cache) (Test, Build)
 * [actions/upload-artifact@v3](https://github.com/actions/upload-artifact) (Build)
 * [actions/download-artifact@v3](https://github.com/actions/download-artifact) (Build)
-
-*The only Action that is "unofficial" (made by an independent dev and not GitHub)
