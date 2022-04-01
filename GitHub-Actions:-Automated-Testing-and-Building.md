@@ -6,18 +6,23 @@ GitHub Actions run 'workflow' scripts to test and build the application on GitHu
 
 ## When do they run?
 
-[Test](https://github.com/UPEI-Android/library-journal-entitlements-project/blob/main/.github/workflows/test.yml) will run when there is a PR or push to `main` or `release` and will run tests for both the frontend and backend.
+[Test](../blob/main/.github/workflows/test.yml)
+will run when there is a PR or push to `main` or `release` and will run tests for both the frontend and backend.
 
-[Build](https://github.com/UPEI-Android/library-journal-entitlements-project/blob/main/.github/workflows/build.yml) will run when there is a PR or push to `release`. It does not run tests itself, only builds the frontend and backend into a single `.zip`.
+[Build](../blob/main/.github/workflows/build.yml)
+will run when there is a PR or push to `release`. It does not run tests itself, only builds the frontend and backend into a single `.zip`.
 
 ## Where are they?
 
-The workflow scripts are in [`.github/workflows`](https://github.com/UPEI-Android/library-journal-entitlements-project/tree/main/.github/workflows). You can view all GitHub Actions workflow jobs (currently running and completed) on [the repo Actions page](https://github.com/UPEI-Android/library-journal-entitlements-project/actions).
+The workflow scripts are in
+[`.github/workflows`](../blob/main/.github/workflows).
+You can view all GitHub Actions workflow jobs (currently running and completed) on [the repo Actions page](https://github.com/UPEI-Android/library-journal-entitlements-project/actions).
 
 ## Downloading the latest build of the application
 
 ### NOTE: Regular users should not follow these steps, only project contributors
-#### Regular users can find the latest released build on [the Releases page](https://github.com/UPEI-Android/library-journal-entitlements-project/releases)
+#### Regular users can find the latest released build on
+[the Releases page](https://github.com/UPEI-Android/library-journal-entitlements-project/releases)
 
 **Visit [the Build workflow tab on the repo Actions page](https://github.com/UPEI-Android/library-journal-entitlements-project/actions/workflows/build.yml),**
 
