@@ -1,4 +1,4 @@
-As it stands now, GitHub Actions have been added to this repo for testing and building the app.
+GitHub Actions have been added to this repo for testing and building the app!
 
 ## What do they do?
 
