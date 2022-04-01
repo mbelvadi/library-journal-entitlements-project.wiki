@@ -9,13 +9,14 @@ You can use the site to navigate the documentation, or append 'MDN' to your Goog
 You will have to know roughly the name of the thing you're looking for. But, once you know the name, MDN will have all the answers you could ever want.
 
 ## Arrow Functions () => {}
+
 ```jsx
-() => {}; // no name; "anonymous" function
+// 1
+() => {}; // unnamed, "anonymous" function
 
-// is roughly equivalent to:
-function namedFunc(){}; // named therefore not anonymous, non-arrow function
+function namedFunc(){}; // named, non-arrow function
 
-
+// 2
 const func = (var) => {
     console.log(var);
 };
@@ -25,7 +26,7 @@ const func = function(var) {
     console.log(var);
 };
 
-
+// 3
 // don't use these; the function variables can be reassigned
 let func = (var) => {
     console.log(var)
@@ -36,19 +37,20 @@ function func(var) {
 };
 
 func = (newVar) => { differentBehavior(); } // valid; now calling func will behave differently
-
 ```
+
 This is Javascript shorthand for a function, known as "arrow functions".
 
 In the first instance, we are creating an anonymous function that accepts nothing and executes nothing. You will often see anonymous functions used as parameters when calling other functions.
 
 In the second, we are using the shorthand to define a function by using the characters `=>` instead of typing out "function".
 
-In the third instance, we define a named function similarly to the second instance, however, the named function is just a function object and can be reassigned to be a different function. Most of the time this is not desired. More on `const` in [`const` vs `let` vs `var`](#const-vs-let-vs-var)
+In the third instance, we define a named function similarly to the second instance, however, the named function is just a function object and can be reassigned to be a different function. Most of the time this is not desired. More on `const` in [`const` vs `let` vs `var`](#const-vs-let-vs-var).
 
 [Arrow Functions on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions). 
 
-## JSX - "Why is there HTML in my Javascript?"
+## React JSX - "Why is there HTML in my Javascript?"
+
 ```jsx
   const mapLinkToButton = (link) => {
     return (
@@ -60,6 +62,7 @@ In the third instance, we define a named function similarly to the second instan
     );
   };
 ```
+
 As part of React, JSX is an extension of Javascript syntax to allow the expression of HTML elements. It also allows you to pass Javascript expressions to them as properties.
 
 These HTML expressions become React components under the hood.
@@ -71,6 +74,7 @@ You can see in the properties 'key' and 'onClick', we are using `{}` curly brace
 [React Docs on JSX](https://reactjs.org/docs/introducing-jsx.html).
 
 ## React `useEffect()`
+
 ```jsx
 React.useEffect(
   () => {
@@ -79,6 +83,7 @@ React.useEffect(
   [variableName] // dependencies array
 );
 ```
+
 The `useEffect()` function, or "hook", accepts a function and an optional array of "dependencies".
 
 The function provided to `useEffect()` will run when the value of any of the variables passed in the dependencies array.
@@ -88,12 +93,14 @@ If the array is empty, `[]`, the function will run once when the component is co
 [React docs on "Using the Effect Hook"](https://reactjs.org/docs/hooks-effect.html).
 
 ## Ternary Operator ? :
+
 ```jsx
 const envAppRoute =
 process.env.NODE_ENV === 'development'
   ? `http://localhost/library-journal-entitlements-project/server/routes`
   : `${data.appRoute}/routes`;
 ```
+
 The ternary operator is a shorthand if statement.
 
 If the statement, `process.env.NODE_ENV === 'development'` is true, then the whole expression evaluates to what follows the `?`; if the statement is false, the whole expression evaluates to what follows the `:`.
@@ -121,6 +128,7 @@ We recommend you use `const` until you find out you need to reassign the variabl
 ## Destructuring { var1, var2 } = getObject();
 
 ```jsx
+// 1
 const { style, apiRoute } = React.useContext(AppContext);
 
 // equivalent to : 
@@ -128,7 +136,7 @@ const result = React.useContext(AppContext);
 const style = result.style;
 const apiRoute = result.apiRoute;
 
-
+// 2
 // can also assign to differently named variables
 const { style: myStyle, apiRoute: myApiRoute } = React.useContext(AppContext);
 
@@ -136,27 +144,47 @@ const { style: myStyle, apiRoute: myApiRoute } = React.useContext(AppContext);
 const result = React.useContext(AppContext);
 const myStyle = result.style;
 const myApiRoute = result.apiRoute;
+
+//3
+let variable = null;
+// ... other stuff ...
+({variable} = obj);
 ```
+
 Destructuring is a shorthand for assigning the contents of an object to one or more local variables.
 
+In the first instance, we see that we can grab the property values from an object and use them to initialize new local variables of the same name as the object properties.
 
+In the second instance, we see that we can name our local variables differently and express which local variable will be initialized with the property value.
+
+In the third instance, we can see that we can also use destructuring to assign to a preexisting variable, but this requires wrapping the expression in `()` parentheses.
 
 [Destructuring on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment#object_destructuring)
 
 
-## WIP - Snippets to describe/explain
-```jsx
-// useState()
-const [fileLinks, setFileLinks] = React.useState([]);
+## React `useState()`
 
+```jsx
+const [fileLinks, setFileLinks] = React.useState([]);
+```
+
+This project uses functional components and hooks as opposed to a typical object oriented approach. This affects how we change state.
+
+When calling `React.useState()`, two objects are returned. One is the variable that will hold the current state, and the second is a function to update the state.
+
+As a parameter, you give `React.useState()` an initial state for the variable, eg. an empty array `[]` in the example above.
+
+When calling the returned function to update the state, you pass the new value for the variable as a parameter.
+
+[React `useState()` docs](https://reactjs.org/docs/hooks-state.html).
+
+### TODO:
+
+```jsx
 // async and await
 const getFileLinks = async () => {
     const data = await (await fetch(`${apiRoute}/list-files`)).json();
     setFileLinks(data);
-  };
+};
 
 ```
-
-
-
-[React `useState()`](https://reactjs.org/docs/hooks-state.html)
