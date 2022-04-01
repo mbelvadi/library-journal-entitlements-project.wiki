@@ -4,7 +4,7 @@ The application is largely divided between the frontend (`client` directory) and
 
 The frontend of the application is a [client side rendered](https://stackoverflow.com/a/27291188/7789162), and [client side routed/single page](https://reactrouter.com/docs/en/v6/getting-started/concepts) [React](https://reactjs.org/docs/getting-started.html) Javascript application.
 
-The primary working parts of the frontend lie in the `client/src/pages` and `client/src/components` directories.
+The primary pieces of the frontend lie in the [`client/src/pages`](../blob/main/client/src/pages) and `client/src/components` directories.
 
 React applications are built with a collection of nested React components. The files in `client/src/pages` describe components that are complete pages to be be displayed to the user, and the files in `client/src/components` describe components that are complex enough to warrant their own file and may be used in multple pages of the application.
 
@@ -23,3 +23,5 @@ A lot of the components used in this application are imported from the antd (Ant
 # Backend
 
 The backend of the application is serviced by PHP scripts that are accessible on the HTTP server.
+
+Two SQLite3 databases are used; `ljep.db` to index and store PAR spreadsheets, and `admin.db` to store admin related application state. 
