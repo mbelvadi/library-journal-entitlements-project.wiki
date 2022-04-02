@@ -9,8 +9,10 @@ You will want to:
 
 * [Install Node.js](#Install-Node.js)
 * Run `npm install` in your project [`client`](../blob/main/client) directory
-* [Install XAMPP](#XAMPP-Install) or [Alternative (Ubuntu/Debian)](#Alternative-Backend-Install-(Ubuntu/Debian))
+* Install apache2 and PHP either by [installing XAMPP](#XAMPP-Install) or [installing via package manager (Ubuntu/Debian)](#Alternative-Backend-Install-(Ubuntu/Debian))
 * [Install Composer and use it to install backend PHP dependencies](#Composer)
+
+Finally, run `npm start` in your project [`client`](../blob/main/client) directory. A browser window pointing at the site should open. You should be able to interact with the app completely.
 
 # Frontend
 
