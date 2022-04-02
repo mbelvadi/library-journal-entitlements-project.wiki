@@ -1,8 +1,31 @@
+We recommend [VSCode](https://code.visualstudio.com/download) as your editor for this project.
+
+First you should clone the repository, then follow these instructions to setup the rest of the development environment.
+
+
+# Steps
+
+You will want to:
+
+* [Install Node.js](Install Node.js)
+* [Install XAMPP]() or [Alternative (Ubuntu/Debian)](Alternative Backend Install (Ubuntu/Debian))
+
 # Frontend
+
+## Install Node.js
+
+You can choose to install it using a
+[prebuilt installer](https://nodejs.org/en/download/),
+or
+[using a package manager](https://nodejs.org/en/download/package-manager),
+or
+[nvm (Linux and macOS)](https://github.com/nvm-sh/nvm#installing-and-updating)
 
 ### Available Scripts
 
-In the project directory, you can run:
+In the project
+[`client`](../blob/main/client)
+directory, you can run:
 
 #### `npm start`
 
@@ -19,13 +42,15 @@ This will start Jest in interactive mode. It will run all tests in
 
 #### `npm run build`
 
-Builds the app for production to the `build` folder.\
+Builds the app for production to the `build` folder.
 It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
+The build is minified and the filenames include the hashes.
 Your app is ready to be deployed!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+See the section about
+[deployment](https://facebook.github.io/create-react-app/docs/deployment)
+for more information.
 
 ## Useful VSCode Extensions
 
@@ -53,9 +78,9 @@ Prettier should now be formatting your code! Note in the root of the project you
 
 This [extension](https://marketplace.visualstudio.com/items?itemName=dsznajder.es7-react-js-snippets) provides some helpful snippets for react apps.
 
-# Server
+# Backend
 
-## XAMPP
+## XAMPP Install
 
 The following steps outline how to set up the PHP server on windows using XAMPP (tested on windows 11, should be identical for windows 10).
 
@@ -81,7 +106,23 @@ The following steps outline how to set up the PHP server on windows using XAMPP 
 
 Congrats! You have now set up the PHP server in your dev environment. Read on as there are a few more things to do in order to get everything working.
 
-## Alternative Install (Ubuntu/Debian)
+### `PHP.ini`
+
+Some dependencies may depend on certain PHP extensions such as the gd PHP extension.
+
+In XAMPP you can enable these extensions by navigating to your `php.ini` file ().
+
+![image](https://user-images.githubusercontent.com/29820235/161195917-27c76ebf-1e81-4d48-97a8-404c80904933.png)
+
+Once in the `php.ini` file you are going to want to find the line containing the
+gd extension `;extension=gd` and remove the colon. You can then save the file
+and restart your apache server to enable the changes.
+
+To enable SQLite3 find the line that reads `;extension=sqlite3`, remove the colon, save the file, and
+then restart your apache server to enable the changes.
+
+
+## Alternative Backend Install (Ubuntu/Debian)
 
 1. Install all packages required
 
@@ -119,11 +160,18 @@ Change `AllowOverride None` to `AllowOverride All`
 
 `sudo ln -s path-to-your-repository/library-journal-entitlements-project/ /var/www/html/library-journal-entitlements-project`
 
-7. Ensure file permissions are 766. Replace `path-to-your-repository/` with the path to your repository
+7. Configure php.ini file:
+
+Edit `/etc/php/7.4/apache2/php.ini`:
+* set max_execution_time to 0
+* set post_max_size and upload_max_filesize to 0
+* and enable the sqlite3 and gd2 extensions by removing the colons at `;extension=sqlite3` and `;extension=gd`
+
+8. Ensure file permissions are 766. Replace `path-to-your-repository/` with the path to your repository
 
 `sudo chmod -R 766 /var/www/html/ && sudo chmod -R 766 path-to-your-repository/library-journal-entitlements-project/`
 
-8. Restart apache2
+9. Restart apache2
 
 `sudo systemctl restart apache2.service`
 
@@ -132,28 +180,6 @@ Change `AllowOverride None` to `AllowOverride All`
 
 Composer is a dependency management tool for PHP. [Instructions](https://getcomposer.org/doc/00-intro.md#introduction) to download Composer.
 
-The actual dependencies are not committed to the repo so to download them you will need to run the following command `composer install` in the server directory.
-
-Some dependencies may depend on certain PHP extensions such as the gd PHP extension. In XAMPP you can enable these extensions by navigating to your php.ini file.
-
-![image](https://user-images.githubusercontent.com/29820235/161195917-27c76ebf-1e81-4d48-97a8-404c80904933.png)
-
-Once in the `php.ini` file you are going to want to find the line containing the
-gd extension `;extension=gd` and remove the colon. You can then save the file
-and restart your apache server to enable the changes.
-
-## SQLite
-
-The server uses SQLite to store the PAR data to make searching easier. Setting
-up SQLite is simple with PHP, all you need to do is enable the `sqlite3`
-extension. To do this simply navigate to the `php.ini` file (see above) and find
-the line that reads `;extension=sqlite3`. Remove the colon, save the file, and
-thenrestart your apache server to enable the changes.
-
-When working with SQLite a helpful VSCode extension is the
-[SQLite](https://marketplace.visualstudio.com/items?itemName=alexcvzz.vscode-sqlite)
-extension which makes it easy to view the databse and query it.
-
-# Branch naming
-
-When branching off use the following format to name your branch: `FIRST_NAME_INTIAL/branch-task`. So if I (Cal) was working on adding a search endpoint, I would create a branch called `C/search-endpoint`
+The actual dependencies are not committed to the repo so to download them you will need to run the following command `composer install` in the project
+[`server`](../blob/main/server)
+directory.
