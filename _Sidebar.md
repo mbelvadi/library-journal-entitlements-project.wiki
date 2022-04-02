@@ -8,14 +8,14 @@
 
 ## Server Admins
 
-* ### [Site Deployment (WIP)](Site-Deployment-(WIP))
+* ### [Site Deployment (WIP)](Site-Deployment)
 
 * ### [Site Update Process](Site-Update-Process)
 
 
 ## Contributers and Maintainers
 
-* ### [Developer Setup & Tips](Developer-Setup-&-Tips)
+* ### [Developer Setup](Developer-Setup)
 
 * ### [Application Technical Overview](Application-Technical-Overview)
 
