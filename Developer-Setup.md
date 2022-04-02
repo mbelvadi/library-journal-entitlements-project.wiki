@@ -10,7 +10,7 @@ You will want to:
 * [Install Node.js](#Install-Node.js)
 * Run `npm install` in your project [`client`](../blob/main/client) directory
 * Install apache2 and PHP either by [installing XAMPP](#XAMPP-Install) or [installing via package manager (Ubuntu/Debian)](#Alternative-Backend-Install-(Ubuntu/Debian))
-* [Install Composer and use it to install backend PHP dependencies](#Composer)
+* [Install Composer](#Composer) and run `composer install` in the project [`server`](../blob/main/server) directory
 
 Finally, run `npm start` in your project [`client`](../blob/main/client) directory. A browser window pointing at the site should open. You should be able to interact with the app completely.
 
@@ -188,6 +188,6 @@ Edit `/etc/php/7.4/apache2/php.ini`:
 
 Composer is a dependency management tool for PHP. [Instructions to download Composer](https://getcomposer.org/doc/00-intro.md#introduction).
 
-The actual dependencies are not committed to the repo so to download them you will need to run the following command `composer install` in the project
+The actual dependencies are not committed to the repo so to download them you will need to run `composer install` in the project
 [`server`](../blob/main/server)
 directory.
