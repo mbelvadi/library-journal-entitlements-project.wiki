@@ -8,7 +8,7 @@ You can use the site to navigate the documentation, or append 'MDN' to your Goog
 
 You will have to know roughly the name of the thing you're looking for. But, once you know the name, MDN will have all the answers you could ever want.
 
-## Arrow Functions () => {}
+## Arrow Functions `() => {}`
 
 ```jsx
 // 1
@@ -92,7 +92,7 @@ If the array is empty, `[]`, the function will run once when the component is co
 
 [React docs on "Using the Effect Hook"](https://reactjs.org/docs/hooks-effect.html).
 
-## Ternary Operator ? :
+## Ternary Operator `? :`
 
 ```jsx
 const envAppRoute =
@@ -125,7 +125,7 @@ myList = [ 4, 5, 6]; // invalid. reassignment of const variables is not allowed
 
 We recommend you use `const` until you find out you need to reassign the variable. If you do have to reassign, please use `let` and never `var`.
 
-## Destructuring { var1, var2 } = getObject();
+## Destructuring `{ var1, var2 } = getObject();`
 
 ```jsx
 // 1
