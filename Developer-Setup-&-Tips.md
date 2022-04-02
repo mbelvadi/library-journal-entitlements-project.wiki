@@ -115,11 +115,11 @@ Change `AllowOverride None` to `AllowOverride All`
 
 `sudo rm /var/www/html/*`
 
-6. Create symlink to your repository in /var/www/html
+6. Create symlink to your repository in `/var/www/html`. Replace `path-to-your-repository/` with the path to your repository
 
 `sudo ln -s path-to-your-repository/library-journal-entitlements-project/ /var/www/html/library-journal-entitlements-project`
 
-7. Ensure file permissions are 766
+7. Ensure file permissions are 766. Replace `path-to-your-repository/` with the path to your repository
 
 `sudo chmod -R 766 /var/www/html/ && sudo chmod -R 766 path-to-your-repository/library-journal-entitlements-project/`
 
