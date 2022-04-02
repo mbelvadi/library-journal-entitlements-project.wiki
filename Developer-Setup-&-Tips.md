@@ -12,6 +12,11 @@ Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 The page will reload when you make changes.\
 You may also see any lint errors in the console.
 
+#### `npm test`
+
+This will start Jest in interactive mode. It will run all tests in 
+[`client/src/tests`](../blob/main/client/src/tests).
+
 #### `npm run build`
 
 Builds the app for production to the `build` folder.\
@@ -94,9 +99,34 @@ Congrats! You have now set up the PHP server in your dev environment. Read on as
 
 `sudo nano /etc/apache2/apache2.conf`
 
-Find 
+Find this portion of the file
 
 ```
+<Directory /var/www/>
+        Options Indexes FollowSymLinks
+        AllowOverride None
+        Require all granted
+</Directory>
+```
+
+Change `AllowOverride None` to `AllowOverride All`
+
+5. Remove default webpage
+
+`sudo rm /var/www/html/*`
+
+6. Create symlink to your repository in /var/www/html
+
+`sudo ln -s path-to-your-repository/library-journal-entitlements-project/ /var/www/html/library-journal-entitlements-project`
+
+7. Ensure file permissions are 766
+
+`sudo chmod -R 766 /var/www/html/ && sudo chmod -R 766 path-to-your-repository/library-journal-entitlements-project/`
+
+8. Restart apache2
+
+`sudo systemctl restart apache2.service`
+
 
 ## Composer
 
