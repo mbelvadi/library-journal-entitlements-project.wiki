@@ -7,8 +7,10 @@ First you should clone the repository, then follow these instructions to setup t
 
 You will want to:
 
-* [Install Node.js](Install Node.js)
-* [Install XAMPP]() or [Alternative (Ubuntu/Debian)](Alternative Backend Install (Ubuntu/Debian))
+* [Install Node.js](#Install-Node.js)
+* Run `npm install` in your project `client` directory
+* [Install XAMPP](#XAMPP-Install) or [Alternative (Ubuntu/Debian)](#Alternative-Backend-Install-(Ubuntu/Debian))
+* [Install Composer and use it to install backend PHP dependencies](#Composer)
 
 # Frontend
 
@@ -26,6 +28,10 @@ or
 In the project
 [`client`](../blob/main/client)
 directory, you can run:
+
+#### `npm install`
+
+This will create a `node_modules` directory in your `client` directory and install all of the dependencies for building and testing the frontend application.
 
 #### `npm start`
 
