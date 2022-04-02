@@ -81,6 +81,20 @@ This function:
 
 ## DataTable component
 
+`DataTable` lives in
+[`client/src/components/DataTable.jsx`](../blob/main/client/src/components/DataTable.jsx).
+
+The `DataTable` component is largely a wrapper around an
+[antd `Table`](https://ant.design/components/).
+
+It generates the column objects required by antd `Table`, provides column sorting and filtering.
+
+This function:
+```jsx
+const onTableChange = (_pagination, _filters, _sorter, extra) =>
+    setDisplayedData(extra.currentDataSource);
+```
+makes it so when the contents of the `DataTable` change the new contents are sent up to the `SearchResults` page component so that the contents are ready and accessible for TSV export.
 
 # Backend
 
