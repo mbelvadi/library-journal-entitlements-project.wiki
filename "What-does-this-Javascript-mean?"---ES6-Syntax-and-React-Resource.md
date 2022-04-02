@@ -178,16 +178,27 @@ When calling the returned function to update the state, you pass the new value f
 
 [React `useState()` docs](https://reactjs.org/docs/hooks-state.html).
 
-### TODO:
+## `async` and `await`
 
 ```jsx
-// async and await
 const getFileLinks = async () => {
     const data = await (await fetch(`${apiRoute}/list-files`)).json();
     setFileLinks(data);
 };
-
-// spread
-
 ```
+
+Marking a function with `async` means that it will run asynchronously. This allows it to have `await` expressions in its function body. `await` expressions are one way to deal with an expression returning its value asynchronously.
+
+In the example above, the function `getFileLinks()` is marked `async`.
+
+`await` is used twice, once to await for the result from calling fetch on a backend server route, and again to await the retrieval of the JSON from that fetched result.
+
+[`async` functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
+and
+[the `await` operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await)
+on MDN.
+
+
+## Spread Operator `...`
+
 [MDN Spread](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax)
