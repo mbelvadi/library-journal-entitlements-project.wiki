@@ -35,6 +35,9 @@ that describes the HTML for the component with JS mixed in using `{js_expression
 
 A lot of the components used in this application are imported from the antd (Ant Design) dependency. antd is a comprehensive React UI component library with
 [excellent documentation](https://ant.design/components/overview/).
+If you want to add a UI component, its best to look at the
+[antd documentation](https://ant.design/components/overview/)
+and find the equivalent component.
 
 # Backend
 
