@@ -1,4 +1,4 @@
-The application is largely divided between the frontend (`client` directory) and the backend (`server` directory).
+The application is largely divided between the frontend ([`client`](../blob/main/client) directory) and the backend ([`server`](../blob/main/server)  directory).
 
 # Frontend
 
@@ -31,13 +31,56 @@ function Welcome(props) {
 ```
 The name of the functional component is "Welcome", it accepts properties (a JS object called "props") as inputs, and returns
 [React JSX](https://reactjs.org/docs/introducing-jsx.html)
-that describes the HTML for the component with JS mixed in using `{js_expression}`.
+that describes the HTML for the component with JS mixed in using curly braces:`{js_expression}`.
+
+## Antd
 
 A lot of the components used in this application are imported from the antd (Ant Design) dependency. antd is a comprehensive React UI component library with
 [excellent documentation](https://ant.design/components/overview/).
 If you want to add a UI component, its best to look at the
 [antd documentation](https://ant.design/components/overview/)
 and find the equivalent component.
+
+## `App` - The Top Level Component
+
+`App`, lives in
+[`client/src/App.jsx`](../blob/main/client/src/App.jsx).
+It gets some configuration from the server and makes some of its own configuration for the app.
+
+The outer most component it returns is a
+[Context Provider](https://reactjs.org/docs/context.html)
+to the `AppContext` context which allows lower parts of the application access some global configuration information.
+
+The context provider has a child
+[`HashRouter`](https://v5.reactrouter.com/web/api/HashRouter)
+with the routes defined for each page (eg. /search -> SearchResults).
+
+When a user goes to `http://site.domain.com/`, the `HashRouter` sees the path in the URL and chooses which page component to render based on its routes.
+
+## SearchResults page
+
+`SearchResults`, lives in
+[`client/src/pages/SearchResults.jsx`](../blob/main/client/src/pages/SearchResults.jsx).
+
+It uses
+[`React.useEffect()`](https://reactjs.org/docs/hooks-effect.html)
+to fetch search results from the backend server. The function provided to `useEffect()` will be rerun everytime the `search` variable (the search query), or the `apiRoute` is changed.
+
+It returns a component that is largely a styled container for the `DataTable` component which handles the displaying of the search results retrieved in the `useEffect()` function.
+
+### `onClickDownload()` - Exporting to TSV
+
+This function is called when the download TSV button in the `Header` component is clicked.
+
+This function:
+* trims whitespace that may be in cells
+* maps `is_crkn_record` to a 'Y' or 'N'
+* filters out columns that are unwanted
+* creates a string containing the final file contents
+* calls `downloadFileToClient()` to facilitate the file creation and download
+
+## DataTable component
+
 
 # Backend
 
