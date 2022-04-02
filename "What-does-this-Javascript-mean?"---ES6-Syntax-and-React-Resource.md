@@ -201,4 +201,21 @@ on MDN.
 
 ## Spread Operator `...`
 
-[MDN Spread](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax)
+The "spread" operator, `...`, is used to "expand" an iterable object into its elements in place.
+
+The below example is borrowed
+[from MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax)
+and modified.
+
+```jsx
+// 
+const numbers = [1, 2, 3];
+
+// equivalent
+console.log(sum(numbers[0], numbers[1], numbers[2]));
+
+// equivalent
+console.log(sum(...numbers));
+```
+
+[Spread operator on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax)
