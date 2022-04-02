@@ -7,7 +7,7 @@ First you should clone the repository, then follow these instructions to setup t
 
 You will want to:
 
-* [Install Node.js](#Install-Node.js)
+* [Install Node.js](#install-nodejs)
 * Run `npm install` in your project [`client`](../blob/main/client) directory
 * Install apache2 and PHP either by [installing XAMPP](#XAMPP-Install) or [installing via package manager (Ubuntu/Debian)](#alternative-backend-install-ubuntudebian)
 * [Install Composer](#Composer) and run `composer install` in the project [`server`](../blob/main/server) directory
