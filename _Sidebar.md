@@ -8,7 +8,7 @@
 
 ## Server Admins
 
-* ### [Site Deployment (WIP)](Site-Deployment)
+* ### [Site Deployment](Site-Deployment)
 
 * ### [Site Update Process](Site-Update-Process)
 
