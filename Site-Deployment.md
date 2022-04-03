@@ -41,7 +41,8 @@ to the server using a tool like
    - `mv /var/www/LJEP/ /var/www/html/`
 
 5. Update file permissions for website
-   - `chmod -R 766 html/`
+   - `chown -R root:www-data /var/www/html`
+   - `chmod -R 770 /var/www/html` (since the site needs to write to the config and error files write permissions are necessary for the group)
 
 6. Enable htaccess file overrides for website
    - `vim /etc/apache2/apache2.conf`
@@ -61,6 +62,15 @@ to the server using a tool like
     - Set `max_execution_time` to 0 (fetching CRKN files or uploading large files can cause a long execution time)
     - Set `post_max_size` and `upload_max_filesize` to 0 (allows for large spreadsheets to be uploaded)
     - Enable `sqlite3` and `gd2` extensions
+
+11. Configure root of website
+    - `vim pathToSite/root.json`
+    - Set the appRoute variable to the path your website will be located. So for example if you site is hosted at `https://upei.ca/PAR-search/` then your root.json file would look like the following:
+    ```
+    {
+       "appRoute": "https://upei.ca/PAR-search"
+    }
+    ```
 
 11. Restart Apache
     - `systemctl restart apache2`
