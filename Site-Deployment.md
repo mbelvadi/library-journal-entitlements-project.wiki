@@ -1,6 +1,6 @@
 # Overview
 
-The site was built using a PHP backend with Apache hosting in mind, that being said you can host it however you choose. A general overview of the requirements can be found below, followed by a detailed step-by-step installation of the site.
+The site was built using a PHP backend with Apache hosting in mind. A general overview of the requirements can be found below, followed by a detailed step-by-step installation of the site.
 
 # Requirements
 
@@ -17,6 +17,8 @@ The site was built using a PHP backend with Apache hosting in mind, that being s
    - code can add files to the `PAR-files` directory
 
 # Step-by-step Installation
+
+## New Website
 
 **NOTE:** The following installation steps were done on a new **Ubuntu 20.04 EC2 instance**. For this setup, we will overwrite the default `var/www/html` folder created by Apache. If you want to set up the app as a new site take a look at this
 [article](https://www.liquidweb.com/kb/configure-apache-virtual-hosts-ubuntu-18-04/)
@@ -42,7 +44,7 @@ to the server using a tool like
 
 5. Update file permissions for website
    - `chown -R root:www-data /var/www/html`
-   - `chmod -R 770 /var/www/html` (since the site needs to write to the config and error files write permissions are necessary for the group)
+   - `chmod -R 775 /var/www/html`
 
 6. Enable htaccess file overrides for website
    - `vim /etc/apache2/apache2.conf`
@@ -60,6 +62,7 @@ to the server using a tool like
 10. Properly configure `php.ini` file
     - `vim /etc/php/7.4/apache2/php.ini`
     - Set `max_execution_time` to 0 (fetching CRKN files or uploading large files can cause a long execution time)
+    - Set `max_input_time` to -1
     - Set `post_max_size` and `upload_max_filesize` to 0 (allows for large spreadsheets to be uploaded)
     - Enable `sqlite3` and `gd2` extensions
 
@@ -73,4 +76,48 @@ to the server using a tool like
     ```
 
 11. Restart Apache
+    - `systemctl restart apache2`
+
+## Existing Apache2 website
+
+1. Transfer app files to the server
+   - I recommend transferring the ZIP file you can get
+[here](https://github.com/UPEI-Android/library-journal-entitlements-project/releases)
+to the server using a tool like
+[SCP](https://linux.die.net/man/1/scp).
+
+2. Unzip App and move to desired directory
+   - `unzip 'zipfile' -d pathToSubdirectory`
+
+3. Update file permissions for app directory
+   - `chown -R root:www-data pathToSubdirectory`
+   - `chmod -R 775 pathToSubdirectory`
+
+4. Enable htaccess file overrides for website
+   - `vim /etc/apache2/apache2.conf`
+   - set `AllowOverride All` for website directory
+
+5. Enable `rewrite` and `headers` modules
+   - `a2enmod rewrite headers`
+
+6. Install PHP required extensions (ensure 7.4 is replaced by whatever version of PHP you installed)
+   - `apt install php7.4-sqlite3 php7.4-xml php7.4-zip php7.4-curl`
+
+7. Properly configure `php.ini` file
+    - `vim /etc/php/7.4/apache2/php.ini`
+    - Set `max_execution_time` to 0 (fetching CRKN files or uploading large files can cause a long execution time)
+    - Set `max_input_time` to -1
+    - Set `post_max_size` and `upload_max_filesize` to 0 (allows for large spreadsheets to be uploaded)
+    - Enable `sqlite3` and `gd2` extensions
+
+8. Configure root of website
+    - `vim pathToSite/root.json`
+    - Set the appRoute variable to the path your website will be located. So for example if you site is hosted at `https://upei.ca/PAR-search/` then your root.json file would look like the following:
+    ```
+    {
+       "appRoute": "https://upei.ca/PAR-search"
+    }
+    ```
+
+9. Restart Apache
     - `systemctl restart apache2`
