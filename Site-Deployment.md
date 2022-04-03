@@ -27,6 +27,7 @@ which explains the steps to do so.
 **Environment:** Ubuntu 20.04 EC2 instance
 
 1. Install apache
+   - `apt update`
    - `apt install apache2`
 
 2. Transfer app files to the server
