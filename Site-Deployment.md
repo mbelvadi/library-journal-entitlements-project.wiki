@@ -4,7 +4,7 @@ The site was built using a PHP backend with Apache hosting in mind. A general ov
 
 # Requirements
 
-1. PHP is installed
+1. PHP 7+ is installed
 2. The following PHP extensions are installed and enabled:
    - SQLite3 (used for the database)
    - CURL (used to scrape files from the CRKN website)
