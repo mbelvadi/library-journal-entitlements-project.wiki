@@ -86,6 +86,10 @@ Prettier should now be formatting your code! Note in the root of the project you
 
 This [extension](https://marketplace.visualstudio.com/items?itemName=dsznajder.es7-react-js-snippets) provides some helpful snippets for react apps.
 
+### SQLITE 
+
+This VSCode [extension](https://marketplace.visualstudio.com/items?itemName=alexcvzz.vscode-sqlite) allows you to easily open and interact with the SQLite databases within VSCode.
+
 # Backend
 
 ## XAMPP Install
