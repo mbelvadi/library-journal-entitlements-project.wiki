@@ -25,6 +25,10 @@ or
 or
 [nvm (Linux and macOS)](https://github.com/nvm-sh/nvm#installing-and-updating)
 
+Upon installing Node.js you should run `npm install` inside your project
+[`client`](../blob/main/client)
+directory to install all the dependencies for the frontend.
+
 ### Available Scripts
 
 In the project
