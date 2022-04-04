@@ -47,9 +47,5 @@ They would have to be edited if we want to:
 * Change the toolchain in use
 * Change the testing framework in use
 
-The GitHub Action dependencies currently in use are:
-* [actions/checkout@v2](https://github.com/actions/checkout) (Test, Build)
-* [actions/setup-node@v2](https://github.com/actions/setup-node); node version 16.x (Test, Build)
-* [actions/cache@v2](https://github.com/actions/cache) (Test, Build)
-* [actions/upload-artifact@v3](https://github.com/actions/upload-artifact) (Build)
-* [actions/download-artifact@v3](https://github.com/actions/download-artifact) (Build)
+To see the GitHub Actions dependencies in use, check
+[the GitHub repo dependency graph](https://github.com/UPEI-Android/library-journal-entitlements-project/network/dependencies).
