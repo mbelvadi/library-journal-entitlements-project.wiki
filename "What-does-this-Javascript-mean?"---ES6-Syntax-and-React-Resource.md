@@ -82,9 +82,14 @@ React.useEffect(
 
 The `useEffect()` function, or "hook", accepts a function and an optional array of "dependencies".
 
-The function provided to `useEffect()` will run when the value of any of the variables passed in the dependencies array.
-If no dependencies array is provided, the provided function will run every time the component is rendered.
-If the array is empty, `[]`, the function will run once when the component is constructed.
+
+It behaves differently based on the dependencies array:
+
+* If the dependencies array contains variables, the provided function will run every time any of their values change
+
+* If no dependencies array is provided, the provided function will run every time the component is rendered
+
+* If the array is empty, `[]`, the function will run once when the component is constructed
 
 [React docs on "Using the Effect Hook"](https://reactjs.org/docs/hooks-effect.html).
 
