@@ -11,15 +11,16 @@ Branches should be named via the automatic branch creation on the page of the re
 ### Function Definitions
 
 ```jsx
-// use this
+// use this (preferred)
 const func = () => {};
 
-// or use this
+// or use this (if you really have to change the function)
 let func = () => {};
 
 // do not use this
 const func = function() {};
 
-// do not use this
+// do not use this 
 function func() {}
+// with the exception of: export default function Func() {}
 ```
