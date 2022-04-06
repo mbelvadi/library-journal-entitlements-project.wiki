@@ -26,6 +26,8 @@ which explains the steps to do so.
 
 **Environment:** Ubuntu 20.04 EC2 instance
 
+**PHP version:** 7.4
+
 1. Install apache
    - `apt update`
    - `apt install apache2`
@@ -40,6 +42,7 @@ to the server using a tool like
    - `rm -rf /var/www/html`
 
 4. Unzip App and move to `/var/www/html`
+   - first install unzip if you don't have it with `apt install unzip`
    - `unzip 'zipfile' -d /var/www/`
    - `mv /var/www/LJEP/ /var/www/html/`
 
@@ -88,6 +91,7 @@ to the server using a tool like
 [SCP](https://linux.die.net/man/1/scp).
 
 2. Unzip App and move to desired directory
+   - first install unzip if you don't have it with `apt install unzip`
    - `unzip 'zipfile' -d pathToSubdirectory`
 
 3. Update file permissions for app directory
