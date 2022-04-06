@@ -12,7 +12,7 @@ You will have to know roughly the name of the thing you're looking for. But, onc
 
 ```jsx
 // Instance 1
-() => {}; // unnamed, "anonymous" function
+() => {}; // unnamed, "anonymous" arrow function
 
 function namedFunc(){}; // named, non-arrow function
 
@@ -27,7 +27,7 @@ const func = function(var) {
 };
 
 // Instance 3
-// don't use these; the function variables can be reassigned
+// don't use this; the function variables can be reassigned
 let func = (var) => {
     console.log(var)
 }
