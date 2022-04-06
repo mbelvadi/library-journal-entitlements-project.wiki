@@ -11,12 +11,12 @@ You will have to know roughly the name of the thing you're looking for. But, onc
 ## Arrow Functions `() => {}`
 
 ```jsx
-// 1
+// Instance 1
 () => {}; // unnamed, "anonymous" function
 
 function namedFunc(){}; // named, non-arrow function
 
-// 2
+// Instance 2
 const func = (var) => {
     console.log(var);
 };
@@ -26,17 +26,13 @@ const func = function(var) {
     console.log(var);
 };
 
-// 3
+// Instance 3
 // don't use these; the function variables can be reassigned
 let func = (var) => {
     console.log(var)
 }
 
-function func(var) {
-    console.log(var)
-};
-
-func = (newVar) => { differentBehavior(); } // valid; now calling func will behave differently
+func = (newArgument) => { differentBehavior(); } // valid; now calling func will behave differently
 ```
 
 This is Javascript shorthand for a function, known as "arrow functions".
