@@ -12,7 +12,7 @@ The backend tests cover almost all of the API endpoints with the exception of `/
 
 Before you run the tests it's important to understand that the tests will **wipe the database** and **modify the config file**. If your okay with that then you can proceed with the following steps:
 
-Prerequisite: Composer must be installed. [More info on composer can be found here.](wiki/Developer-Setup#composer)
+Prerequisite: Composer must be installed. [More info on composer can be found here.](Developer-Setup#composer)
 
 1. Ensure `adminSetup` is set to false in the `config.json` file.
     - The tests create a new admin so if this value is set to `true` then these tests will fail
