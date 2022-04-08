@@ -1,5 +1,7 @@
 # Overview
 
+Before hoping into the developer setup make sure you have a solid understanding of the technical aspects of the project by checking out [this page](Application-Technical-Overview).
+
 We recommend [VSCode](https://code.visualstudio.com/download) as your editor for this project.
 
 It's important to note that these instructions will explain how to set up the client and server on two separate ports. This makes it easier to develop the website and make changes. When the website is in production both the server and the client will run on the same port.
