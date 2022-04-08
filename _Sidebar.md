@@ -10,10 +10,11 @@
 
 * ### [Site Deployment](Site-Deployment)
 
-* ### [Site Update Process](Site-Update-Process)
+* ### [Site Configuration](Site-Configuration)
+
+* ### [Spreadsheet Formatting](Spreadsheet-Formatting)
 
 * ### [Site Update Process](Site-Update-Process)
-
 
 
 ## Contributors and Maintainers
