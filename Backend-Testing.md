@@ -23,4 +23,4 @@ Prerequisite: Composer must be installed. [More info on composer can be found he
 
 If you are just adding a test to an existing test file then you simply just need to add a function. Be sure to follow PHPUnit best practices for [writing tests](https://phpunit.readthedocs.io/en/9.5/writing-tests-for-phpunit.html).
 
-If you need to add a new test file then you will have to include the file in the `phpunit.xml` file. More about the configuration file can be found [here](https://phpunit.readthedocs.io/en/9.5/configuration.html)
+If you need to add a new test file then you will have to include the file in the `phpunit.xml` file. More about the configuration file can be found [here](https://phpunit.readthedocs.io/en/9.5/configuration.html).
