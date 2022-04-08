@@ -69,6 +69,7 @@ to the server using a tool like
     - Set `max_input_time` to -1
     - Set `post_max_size` and `upload_max_filesize` to 0 (allows for large spreadsheets to be uploaded)
     - Enable `sqlite3` and `gd2` extensions
+    - Note, the `memory_limit` option may need to be configured to meet your needs. In order for extremely large queries to work (I'm talking thousands and hundreds of thousands of results) then the `memory_limit` will need to be increased or disabled. If your comfortable with queries maxing out at 25 - 50K result than a memory limit of 128M should suffice.
 
 11. Configure root of website
     - `vim pathToSite/root.json`
@@ -114,6 +115,7 @@ to the server using a tool like
     - Set `max_input_time` to -1
     - Set `post_max_size` and `upload_max_filesize` to 0 (allows for large spreadsheets to be uploaded)
     - Enable `sqlite3` and `gd2` extensions
+    - Note, the `memory_limit` option may need to be configured to meet your needs. In order for extremely large queries to work (I'm talking thousands and hundreds of thousands of results) then the `memory_limit` will need to be increased or disabled. If your comfortable with queries maxing out at 25 - 50K result than a memory limit of 128M should suffice.
 
 8. Configure root of website
     - `vim pathToSite/root.json`
