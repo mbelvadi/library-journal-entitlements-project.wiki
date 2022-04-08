@@ -13,13 +13,13 @@
 * ### [Site Update Process](Site-Update-Process)
 
 
-## Contributers and Maintainers
+## Contributors and Maintainers
+
+* ### [Application Technical Overview](Application-Technical-Overview)
 
 * ### [Developer Setup](Developer-Setup)
 
 * ### [Project Style and Etiquette](Project-Style-and-Etiquette)
-
-* ### [Application Technical Overview](Application-Technical-Overview)
 
 * ### ["What does this Javascript mean?" ES6 Syntax and React Resource]("What-does-this-Javascript-mean%3F"---ES6-Syntax-and-React-Resource)
 
