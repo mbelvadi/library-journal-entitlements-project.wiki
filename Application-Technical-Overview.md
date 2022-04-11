@@ -134,4 +134,4 @@ The backend has two external PHP dependencies:
 1. [Simple Html Dom](https://simplehtmldom.sourceforge.io/docs/1.9/index.html) which is used to scrape the CRKN site in order to get the spreadsheets.
 2. [Spout](https://opensource.box.com/spout/) which is used to read the spreadsheet data into the database.
 
-In order to manage these dependencies [Composer](https://getcomposer.org/doc/00-intro.md#introduction) was used. These dependencies get built automatically with [GitHub Actions](GitHub-Actions:-Automated-Testing-and-Building).
+In order to manage these dependencies [Composer](https://getcomposer.org/doc/00-intro.md#introduction) was used. These dependencies get built automatically with [GitHub Actions](./GitHub-Actions:-Automated-Testing-and-Building).
