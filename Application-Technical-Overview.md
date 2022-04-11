@@ -98,10 +98,31 @@ makes it so when the contents of the `DataTable` change the new contents are sen
 
 # Backend
 
-The backend of the application is serviced by PHP scripts that are accessible on the HTTP server.
- 
-Two SQLite3 databases are used;
-[`ljep.db`](../blob/main/server/database)
-to index and store PAR spreadsheets, and
-[`admin.db`](../blob/main/server/database)
-to store admin related application state. 
+The backend of the application is written in PHP and meant to run on an Apache server. The backend consists of 3 main components:
+1. An SQLite database to store the data in the spreadsheets and make it easily searchable.
+2. An API that allows the frontend to receive and display the data.
+3. And tests.
+
+## Database
+
+In the [`database`](../blob/main/server/database) folder you will find everything pertaining to the database of the system. Including the 3 database files:
+1. [`ljep.db`](../blob/main/server/database) which is used to index and store PAR spreadsheet data.
+2. [`admin.db`](../blob/main/server/database) which is used to store admin related application state.
+3. [`lock.db`](../blob/main/server/database) which is used to store `ljep.db` related state.
+
+In this folder you will also find migration scripts that were used to create these database files and util scripts that are used to ingest and delete data into the tables.
+
+## API
+
+All the API code can be found in the [`routes`](../blob/main/server/routes) folder. Any route that is admin protected will be found in the [`admin`](../blob/main/server/routes/admin) subfolder. When adding new routes be sure to look at pre-existing routes to understand how they should be setup. Generally a route will include the following steps:
+
+1. Validate input.
+2. IF ADMIN ROUTE: validate admin token.
+3. Perform route operation.
+4. Return response.
+
+## Testing
+
+All the tests for the backend can be found in the [`tests`](../blob/main/server/tests) folder. When making changes to the backend it's important to run the tests locally to ensure they all pass before pushing code to the repository. 
+
+You can learn more about the backend testing [here](Backend-Testing).
