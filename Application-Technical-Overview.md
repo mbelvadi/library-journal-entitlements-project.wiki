@@ -126,3 +126,12 @@ All the API code can be found in the [`routes`](../blob/main/server/routes) fold
 All the tests for the backend can be found in the [`tests`](../blob/main/server/tests) folder. When making changes to the backend it's important to run the tests locally to ensure they all pass before pushing code to the repository. 
 
 You can learn more about the backend testing [here](Backend-Testing).
+
+## Dependencies
+
+The backend has two external PHP dependencies:
+
+1. [Simple Html Dom](https://simplehtmldom.sourceforge.io/docs/1.9/index.html) which is used to scrape the CRKN site in order to get the spreadsheets.
+2. [Spout](https://opensource.box.com/spout/) which is used to read the spreadsheet data into the database.
+
+In order to manage these dependencies [Composer](https://getcomposer.org/doc/00-intro.md#introduction) was used. These dependencies get built automatically with [GitHub Actions](GitHub-Actions:-Automated-Testing-and-Building).
