@@ -33,6 +33,7 @@ which explains the steps to do so.
    - `apt install apache2`
 
 2. Transfer app files to the server
+   - If you don't already have the zip file you can access it via the release tab of the repo.
    - I recommend transferring the ZIP file you can get
 [here](https://github.com/UPEI-Android/library-journal-entitlements-project/releases)
 to the server using a tool like
@@ -86,6 +87,7 @@ to the server using a tool like
 ## Existing Apache2 website
 
 1. Transfer app files to the server
+   - If you don't already have the zip file you can access it via the release tab of the repo.
    - I recommend transferring the ZIP file you can get
 [here](https://github.com/UPEI-Android/library-journal-entitlements-project/releases)
 to the server using a tool like
