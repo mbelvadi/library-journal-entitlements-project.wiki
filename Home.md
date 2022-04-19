@@ -5,5 +5,5 @@ Look to the right for the various wiki sections.
 
 The basic help information for end users is in [App Basic Usage](https://github.com/mbelvadi/library-journal-entitlements-project/wiki/App-Basic-Usage).
 
-Installation instructions for System Administrators who have sudo access to their Apache sites or are setting up a new one is in [Site Deployment](https://github.com/mbelvadi/library-journal-entitlements-project/wiki/Site-Deployment).
+Installation instructions for System Administrators who have sudo access to their Apache sites or are setting up a new one are in [Site Deployment](https://github.com/mbelvadi/library-journal-entitlements-project/wiki/Site-Deployment).
 
