@@ -115,14 +115,14 @@ If the statement, `process.env.NODE_ENV === 'development'` is true, then the who
 **Important Note**: declaring a variable with `const` **DOES NOT MAKE IT IMMUTABLE**. It only prevents reassignment.
 
 ```jsx
-const myList = [ 0, 1, 2 ];
+const myList = [0, 1, 2];
 myList.push(3); // valid. the list will be mutated
-myList = [ 4, 5, 6]; // invalid. reassignment of const variables is not allowed
+myList = [4, 5, 6]; // invalid. reassignment of const variables is not allowed
 ```
 
 `let` is equivalent to `const` except it allows reassignment.
 
-`var` declarations make the variable of global scope. Global state is frowned upon, inconsistent, and should never *need* to be used.
+`var` declarations make the variable of global scope. Global state is frowned upon, inconsistent, and should almost never *need* to be used. If you feel you need to introduce global state that would indeed be useful to have accessible in multiple parts of the app, put it in and access it via the "AppContext" [React Context object](https://reactjs.org/docs/context.html).
 
 We recommend you use `const` until you find out you need to reassign the variable. If you do have to reassign, please use `let` and never `var`.
 
