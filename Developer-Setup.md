@@ -117,7 +117,7 @@ Edit `/etc/php/7.4/apache2/php.ini`:
 The frontend setup will be the same for all environments. The steps are as follows:
 
 1. Install Node.js
-    You can choose to install it using a [prebuilt installer](https://nodejs.org/en/download/), or [using a package manager (https://nodejs.org/en/download/package-manager), or [nvm (Linux and macOS)](https://github.com/nvm-sh/nvm#installing-and-updating)
+    You can choose to install it using a [prebuilt installer](https://nodejs.org/en/download/), or [using a package manager](https://nodejs.org/en/download/package-manager), or [nvm (Linux and macOS)](https://github.com/nvm-sh/nvm#installing-and-updating)
 
 2. Run `npm install` in your project [`client`](../blob/main/client) directory
 
