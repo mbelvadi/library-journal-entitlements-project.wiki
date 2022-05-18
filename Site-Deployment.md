@@ -74,13 +74,18 @@ to the server using a tool like
 
 11. Configure root of website
     - `vim pathToSite/root.json`
-    - Set the appRoute variable to the path your website will be located. So for example if you site is hosted at `https://upei.ca/PAR-search/` then your root.json file would look like the following:
+    - Set the appRoute variable to the path where you installed it, relative to `/var/www/html`. So for example if your site is hosted at `https://upei.ca/PAR-search/` so you put the files in `/var/www/html/PAR-Search` then your root.json file would look like the following:
     ```
     {
        "appRoute": "https://upei.ca/PAR-search"
     }
     ```
-
+    - If this is the only software in your site, ljep.upei.ca, so you have put all the files at the top level of `/var/www/html`, then your root.json file would just be:
+    ```
+    {
+       "appRoute": "https://ljep.upei.ca"
+    }
+    ```
 11. Restart Apache
     - `systemctl restart apache2`
 
