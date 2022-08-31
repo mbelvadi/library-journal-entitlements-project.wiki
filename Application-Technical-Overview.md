@@ -85,7 +85,7 @@ This function:
 [`client/src/components/DataTable.jsx`](../blob/main/client/src/components/DataTable.jsx).
 
 The `DataTable` component is largely a wrapper around an
-[antd `Table`](https://ant.design/components/).
+[antd `Table`](https://ant.design/components/table/).
 
 It generates the column objects required by antd `Table`, provides column sorting and filtering.
 
