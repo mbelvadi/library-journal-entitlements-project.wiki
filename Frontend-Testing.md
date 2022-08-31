@@ -10,7 +10,7 @@ Moving forward, we should not use [`fireEvent`](https://testing-library.com/docs
 
 Inside a test, before making assertions on a React component, sometimes you will need to use `act()` so that the component will be better "synced" with how it would behave in a normal browser environment.
 
-Most of the time, React Testing Library provides functions that handle this. Please read this excellent post about when to use `act()` and fixing `act()` warnings](https://kentcdodds.com/blog/fix-the-not-wrapped-in-act-warning)
+Most of the time, React Testing Library provides functions that handle this. Please read [this excellent post about when to use `act()` and fixing `act()` warnings](https://kentcdodds.com/blog/fix-the-not-wrapped-in-act-warning)
 
 You provide `act()` with a function which performs the state change you wish to happen.
 
